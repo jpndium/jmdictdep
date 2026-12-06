@@ -1,5 +1,3 @@
-{"ent_seq":2860740,"k_ele":[{"keb":"行政罰","composition":"行政 罰","dependencies":"行政 罰","kanji":"行 政 罰"}]}
-{"ent_seq":2860741,"k_ele":[{"keb":"屋烏","composition":"屋 烏","dependencies":"屋 烏","kanji":"屋 烏"}]}
 {"ent_seq":2860742,"k_ele":[{"keb":"コンサート会場","composition":"コンサート 会場","dependencies":"コンサート 会場","kanji":"会 場"}]}
 {"ent_seq":2860743,"k_ele":[{"keb":"非活性","composition":"非 活性","dependencies":"非 活性","kanji":"非 活 性"}]}
 {"ent_seq":2860744,"k_ele":[{"keb":"探傷","dependents":"探傷面 浸透探傷検査 超音波探傷器 超音波探傷装置","kanji":"探 傷"}]}
@@ -10733,7 +10731,7 @@
 {"ent_seq":2872207,"k_ele":[{"keb":"本城","kanji":"本 城"}]}
 {"ent_seq":2872208,"k_ele":[{"keb":"商工会","composition":"商工 会","dependencies":"商工 会","kanji":"商 工 会"}]}
 {"ent_seq":2872209,"k_ele":[{"keb":"住民参加","composition":"住民 参加","dependencies":"住民 参加","kanji":"住 民 参 加"}]}
-{"ent_seq":2872210,"k_ele":[{"keb":"膝蓋","dependents":"膝蓋反射 膝蓋腱 膝蓋腱反射 膝蓋骨","kanji":"膝 蓋"}]}
+{"ent_seq":2872210,"k_ele":[{"keb":"膝蓋","dependents":"膝蓋反射 膝蓋腱 膝蓋腱反射 膝蓋靭帯 膝蓋骨","kanji":"膝 蓋"}]}
 {"ent_seq":2872211,"k_ele":[{"keb":"二審","composition":"二 審","dependencies":"二 審","kanji":"二 審"}]}
 {"ent_seq":2872212,"k_ele":[{"keb":"変形労働時間制","composition":"変形 労働 時間制","dependencies":"変形 労働 時間 制 時間制","kanji":"変 形 労 働 時 間 制"}]}
 {"ent_seq":2872213,"k_ele":[{"keb":"裏布","kanji":"裏 布"}]}
@@ -11743,6 +11741,7 @@
 {"ent_seq":2873292,"k_ele":[{"keb":"懸濁物食","composition":"懸濁 物 食","dependencies":"懸濁 物 食","kanji":"懸 濁 物 食"}]}
 {"ent_seq":2873296,"k_ele":[{"keb":"空き教室","composition":"空き 教室","dependencies":"空く 空き 教室","kanji":"空 教 室"}]}
 {"ent_seq":2873297}
+{"ent_seq":2873298}
 {"ent_seq":2873300,"k_ele":[{"keb":"探し","composition":"探す","dependencies":"探す","dependents":"さがし さがし出す さがし当てる しごと探し シゴト探し 人さがし 人捜し 人探し 仕事さがし 仕事探し 嫁さがし 嫁探し 宝さがし 宝捜し 宝探し 捜し 捜しあぐねる 捜しあてる 捜しだす 捜しもとめる 捜し中てる 捜し倦ねる 捜し出す 捜し回る 捜し廻る 捜し当てる 捜し求める 探しあぐねる 探しあてる 探しだす 探しに 探しまわる 探しもとめる 探しモノ 探し中てる 探し倦ねる 探し出す 探し回る 探し廻る 探し当てる 探し求める 枕捜し 犯人捜し 犯人探し 盲探し 職探し 自分探し 部屋探し 金探し 間違い探し","kanji":"探"},{"keb":"捜し","composition":"探し","dependencies":"探す 探し","dependents":"人捜し 宝捜し 捜しあぐねる 捜しあてる 捜しだす 捜しもとめる 捜し中てる 捜し倦ねる 捜し出す 捜し回る 捜し廻る 捜し当てる 捜し求める 枕捜し 犯人捜し","kanji":"捜"}]}
 {"ent_seq":2873301,"k_ele":[{"keb":"拉く","composition":"拉 く","dependencies":"拉る 拉げる 拉 九 く","dependents":"揉み拉く","kanji":"拉"}]}
 {"ent_seq":2873302,"k_ele":[{"keb":"付ける","dependents":"あたりを付ける あとを付ける あとを尾ける いちゃもんを付ける かたを付ける かっこ付ける かまい付ける くくり付ける けじめを付ける けちを付ける けち付ける けりを付ける こぎ付ける こすり付ける すり付ける たき付ける たたき付ける とろみを付ける どやし付ける なすり付ける にらみ付ける のしを付ける はくを付ける ひき付ける ひも付ける もったいを付ける やっ付ける やり付ける アタリを付ける カタを付ける ガンを付ける ガン付ける ケジメを付ける ケチを付ける ケチ付ける ケリを付ける ツケる バカに付ける薬はない バカに付ける薬は無い ページ番号を付ける メリハリを付ける 一段落付ける 丸を付ける 乗り付ける 乗付ける 付る 仰せ付ける 位置付ける 作り付ける 備え付ける 傷付る 優劣を付ける 元気を付ける 元気付ける 冠を付ける 切り付ける 切付ける 刻み付ける 割り付ける 割付ける 割付る 力を付ける 力水を付ける 勇気付ける 勿体を付ける 区別を付ける 印象付ける 取り付ける 取付ける 受け付ける 受付ける 口を付ける 叩き付ける 叱り付ける 名前を付ける 名称を付ける 吸い付ける 吸付ける 吹き付ける 吹付ける 味を付ける 味噌を付ける 味方に付ける 呶鳴り付ける 呼び付ける 呼付ける 唾を付ける 嗅ぎ付ける 噴き付ける 嚇し付ける 因縁を付ける 土を付ける 基礎付ける 塗り付ける 売り付ける 売付ける 始末を付ける 実を付ける 寄せ付ける 寝かし付ける 対応付ける 尾け 尾ける 尾け回す 尾ひれを付ける 尾行る 尾鰭を付ける 差し付ける 差を付ける 差付ける 巻き付ける 巻付ける 帳簿に付ける 引き付ける 引っ付ける 引付ける 弱い石にツケるな 弱い石に付けるな 張り付ける 張付ける 弾みを付ける 当たりを付ける 当て付ける 当りを付ける 彫り付ける 彫付ける 後を付ける 後を尾ける 怒鳴り付ける 恰好付ける 惹き付ける 意味付ける 手を付ける 打ち付ける 打っ付ける 打付ける 抑え付ける 投げ付ける 投付ける 折り紙を付ける 折紙を付ける 押え付ける 押さえ付ける 押し付ける 押付ける 括り付ける 振り付ける 据え付ける 据付ける 摩り付ける 摺り付ける 摺付ける 撥ね付ける 撫で付ける 擦り付ける 擦付ける 攻める石にツケるな 攻める石に付けるな 故事付ける 文を付ける 文付ける 文句を付ける 斬り付ける 方を付ける 方向付ける 日記を付ける 早附け木 曲を付ける 書き付ける 書付ける 札を付ける 来付ける 枠を付ける 染みを付ける 染め付ける 格好を付ける 格好付ける 桟を打ち付ける 植え付ける 構い付ける 構付ける 殴り付ける 気を付ける 決め付ける 決着を付ける 注文を付ける 活気付ける 渡りを付ける 漕ぎ付ける 瀞みを付ける 火を付ける 火を点ける 灯を付ける 灯を点ける 炒り付ける 点け 点けっぱなし 点けっ放し 点ける 焚き付ける 焼き付ける 焼き目を付ける 焼付ける 焼目を付ける 煎り付ける 照り付ける 照付ける 煮付ける 熨斗を付ける 片を付ける 特徴付ける 特色付ける 狙いを付ける 理由を付ける 理論付ける 生み付ける 産み付ける 申し付ける 申付ける 痕を付ける 痛め付ける 白黒を付ける 白黒付ける 盛り付ける 盛付ける 目に焼き付ける 目を付ける 目付ける 眉に唾を付ける 眼を付ける 眼付ける 着付ける 睨み付ける 睨め付ける 稽古を付ける 突き付ける 箔を付ける 節を付ける 紐付ける 組み付ける 結い付ける 結び付ける 結わえ付ける 結付ける 結論付ける 締め付ける 締付ける 縛り付ける 縫い付ける 義務付ける 習慣付ける 聞き付ける 聞付ける 肉を付ける 胸を締め付ける 脅し付ける 色を付ける 色付ける 落ち付ける 落とし前を付ける 落付ける 蒔き付ける 薬を付ける 行き付ける 行付ける 見せ付ける 見付る 見切りを付ける 見附け 見附ける 視付ける 言いがかりを付ける 言い付ける 言付ける 記録を付ける 話を付ける 説き付ける 説付ける 読み付ける 読付ける 護衛を付ける 責め付ける 買い付ける 貸し付ける 貼り付ける 貼付ける 跡を付ける 跡を尾ける 踏み付ける 踏ん付ける 踏付ける 蹴り付ける 身に付ける 送り付ける 造り付ける 運命付ける 道を付ける 道筋を付ける 遣っ付ける 遣り付ける 都合を付ける 門附け 関係付ける 関連付ける 阿呆に付ける薬なし 附け 附ける 附け加える 附け打ち 附け木 附け板 附け根 附け狙う 陰影を付ける 難癖を付ける 難癖付ける 電灯を点ける 順序付ける 順番付ける 頭を付ける 題を付ける 食べ付ける 飲み付ける 飲付ける 飾り付ける 馬鹿に付ける薬はない 馬鹿に付ける薬は無い 駆け付ける 駆付ける 駈け付ける 駈付ける 魅き付ける 𠮟り付ける","kanji":"付"},{"keb":"附ける","composition":"付ける","dependencies":"付ける","dependents":"早附け木 見附け 見附ける 門附け 附け 附け加える 附け打ち 附け木 附け板 附け根 附け狙う","kanji":"附"}]}
@@ -11876,7 +11875,7 @@
 {"ent_seq":2873444,"k_ele":[{"keb":"無韻","dependents":"無韻詩","kanji":"無 韻"}]}
 {"ent_seq":2873445,"k_ele":[{"keb":"笑わす","kanji":"笑"},{"keb":"嗤わす","composition":"嗤わ す","dependencies":"笑う 嗤う 嗤わ です す","kanji":"嗤"}]}
 {"ent_seq":2873446,"k_ele":[{"keb":"突き当てる","composition":"突き 当てる","dependencies":"突き 当てる","kanji":"突 当"},{"keb":"突当てる","composition":"突当 てる","dependencies":"突当 てる","kanji":"突 当"}]}
-{"ent_seq":2873447,"k_ele":[{"keb":"覚えはない","composition":"覚え は ない","dependencies":"覚える 覚え は 無い ない","kanji":"覚"}]}
+{"ent_seq":2873447,"k_ele":[{"keb":"覚えはない","composition":"覚え は ない","dependencies":"覚える 覚え は 無い ない","kanji":"覚"},{"keb":"覚えは無い","composition":"覚え は 無い","dependencies":"覚える 覚え は 無い","kanji":"覚 無"}]}
 {"ent_seq":2873448,"k_ele":[{"keb":"征旅","kanji":"征 旅"}]}
 {"ent_seq":2873449,"k_ele":[{"keb":"眼球炎","composition":"眼球 炎","dependencies":"眼球 炎","kanji":"眼 球 炎"}]}
 {"ent_seq":2873450,"k_ele":[{"keb":"踏ん切る","composition":"踏ん 切る","dependencies":"踏む 踏ん 切る","kanji":"踏 切"}]}
@@ -11894,6 +11893,7 @@
 {"ent_seq":2873462,"k_ele":[{"keb":"海の原","kanji":"海 原"}]}
 {"ent_seq":2873463,"k_ele":[{"keb":"リーマン予想","composition":"リーマン 予想","dependencies":"リーマン 予想","kanji":"予 想"}]}
 {"ent_seq":2873464,"k_ele":[{"keb":"リーマン仮説","composition":"リーマン 仮説","dependencies":"リーマン 仮説","kanji":"仮 説"}]}
+{"ent_seq":2873465}
 {"ent_seq":2873466,"k_ele":[{"keb":"擬似事実","composition":"擬似 事実","dependencies":"疑似 擬似 事実","kanji":"擬 似 事 実"}]}
 {"ent_seq":2873467,"k_ele":[{"keb":"将器","kanji":"将 器"}]}
 {"ent_seq":2873468,"k_ele":[{"keb":"軍事国家","composition":"軍事 国家","dependencies":"軍事 国家","kanji":"軍 事 国 家"}]}
@@ -11901,6 +11901,7 @@
 {"ent_seq":2873470,"k_ele":[{"keb":"くれくれ星人","composition":"くれ くれ 星人","dependencies":"呉れる くれる くれ 星人","kanji":"星 人"},{"keb":"クレクレ星人","composition":"クレクレ 星人","dependencies":"クレクレ 星人","kanji":"星 人"}]}
 {"ent_seq":2873471,"k_ele":[{"keb":"家族性振戦","composition":"家族性 振戦","dependencies":"家族 性 家族性 振戦","kanji":"家 族 性 振 戦"}]}
 {"ent_seq":2873472}
+{"ent_seq":2873474,"k_ele":[{"keb":"呉呉","composition":"呉 呉","dependencies":"呉","kanji":"呉 呉"},{"keb":"呉れ呉れ","composition":"呉れ 呉れ","dependencies":"呉れる 呉れ","kanji":"呉 呉"}]}
 {"ent_seq":2873475,"k_ele":[{"keb":"木柵","kanji":"木 柵"}]}
 {"ent_seq":2873476}
 {"ent_seq":2873477}
@@ -11908,12 +11909,15 @@
 {"ent_seq":2873479,"k_ele":[{"keb":"市大","composition":"市 大","dependencies":"市 大","kanji":"市 大"}]}
 {"ent_seq":2873480,"k_ele":[{"keb":"外傷学","composition":"外傷 学","dependencies":"外傷 学","kanji":"外 傷 学"}]}
 {"ent_seq":2873481,"k_ele":[{"keb":"チェック人","composition":"チェック 人","dependencies":"チェック 人","kanji":"人"}]}
+{"ent_seq":2873482,"k_ele":[{"keb":"膳房","composition":"膳 房","dependencies":"膳 房","kanji":"膳 房"}]}
 {"ent_seq":2873483,"k_ele":[{"keb":"名前を入れる","composition":"名前 を 入れる","dependencies":"名前 を 入れる","kanji":"名 前 入"}]}
 {"ent_seq":2873485,"k_ele":[{"keb":"タイトル画面","composition":"タイトル 画面","dependencies":"タイトル 画面","kanji":"画 面"}]}
+{"ent_seq":2873486,"k_ele":[{"keb":"土木形骸","composition":"土木 形骸","dependencies":"土木 形骸","kanji":"土 木 形 骸"}]}
 {"ent_seq":2873487,"k_ele":[{"keb":"犬牙相制","composition":"犬牙 相 制","dependencies":"犬牙 相 制","kanji":"犬 牙 相 制"}]}
 {"ent_seq":2873488,"k_ele":[{"keb":"眺望絶佳","composition":"眺望 絶佳","dependencies":"眺望 絶佳","kanji":"眺 望 絶 佳"}]}
 {"ent_seq":2873489,"k_ele":[{"keb":"陶犬瓦鶏","composition":"陶 犬 瓦 鶏","dependencies":"陶 犬 瓦 鶏","kanji":"陶 犬 瓦 鶏"}]}
 {"ent_seq":2873490,"k_ele":[{"keb":"虎渓三笑","composition":"虎渓 三 笑","dependencies":"虎渓 三 笑い 笑","kanji":"虎 渓 三 笑"}]}
+{"ent_seq":2873491,"k_ele":[{"keb":"一筆勾消","composition":"一筆 勾 消","dependencies":"一筆 曲がり 勾 消","kanji":"一 筆 勾 消"}]}
 {"ent_seq":2873492,"k_ele":[{"keb":"抑揚頓挫","composition":"抑揚 頓挫","dependencies":"抑揚 頓挫","kanji":"抑 揚 頓 挫"}]}
 {"ent_seq":2873493,"k_ele":[{"keb":"山窟","composition":"山 窟","dependencies":"山 窟","kanji":"山 窟"}]}
 {"ent_seq":2873494,"k_ele":[{"keb":"辺隅","composition":"辺 隅","dependencies":"辺 隅","kanji":"辺 隅"}]}
@@ -11928,12 +11932,14 @@
 {"ent_seq":2873503,"k_ele":[{"keb":"環境報告書","composition":"環境 報告書","dependencies":"環境 報告 書 報告書","kanji":"環 境 報 告 書"}]}
 {"ent_seq":2873504,"k_ele":[{"keb":"副証","composition":"副 証","dependencies":"副 証","kanji":"副 証"}]}
 {"ent_seq":2873505,"k_ele":[{"keb":"腹症","dependents":"急性腹症","kanji":"腹 症"}]}
+{"ent_seq":2873506,"k_ele":[{"keb":"親本","kanji":"親 本"}]}
 {"ent_seq":2873507}
 {"ent_seq":2873508,"k_ele":[{"keb":"無痛覚","composition":"無 痛覚","dependencies":"無 痛覚","kanji":"無 痛 覚"}]}
 {"ent_seq":2873509,"k_ele":[{"keb":"無痛覚症","composition":"無 痛覚 症","dependencies":"無 痛覚 症","kanji":"無 痛 覚 症"}]}
 {"ent_seq":2873510,"k_ele":[{"keb":"フィジカルＡＩ","composition":"フィジカル ＡＩ","dependencies":"フィジカル AI ＡＩ"}]}
 {"ent_seq":2873511,"k_ele":[{"keb":"浸礼派","composition":"浸礼 派","dependencies":"浸礼 派","kanji":"浸 礼 派"}]}
 {"ent_seq":2873512,"k_ele":[{"keb":"だけ弁当","composition":"だけ 弁当","dependencies":"だけ 弁当","kanji":"弁 当"}]}
+{"ent_seq":2873513,"k_ele":[{"keb":"小梅","kanji":"小 梅"}]}
 {"ent_seq":2873514,"k_ele":[{"keb":"突っ","composition":"突 っ","dependencies":"突 っ","dependents":"欲の皮が突っ張る 突っかかる 突っかける 突っきる 突っこみ 突っこむ 突っぱねる 突っぱる 突っ伏す 突っ切る 突っ張る 突っ張れ 突っ掛かる 突っ掛ける 突っ撥ねる 突っ放す 突っ立つ 突っ立てる 突っ走る 突っ込む 突っ返す 腹の皮が突っ張れば目の皮がたるむ 腹の皮が突っ張れば目の皮が弛む 首を突っこむ 首を突っ込む","kanji":"突"},{"keb":"突ん","composition":"突 ん","dependencies":"突 んっ ん","kanji":"突"}]}
 {"ent_seq":2873515}
 {"ent_seq":2873516,"k_ele":[{"keb":"客将","kanji":"客 将"}]}
@@ -11975,23 +11981,127 @@
 {"ent_seq":2873553,"k_ele":[{"keb":"綴じ","dependents":"すくい綴じ とじ とじこみ とじこみ付録 とじ込む 中とじ 中綴じ 平綴じ 無線とじ 無線綴じ 綴じ合せる 綴じ合わせる 綴じ暦 綴じ込む","kanji":"綴"}]}
 {"ent_seq":2873554,"k_ele":[{"keb":"投光","dependents":"投光器 投光機 投光照明 投光照明器","kanji":"投 光"}]}
 {"ent_seq":2873555,"k_ele":[{"keb":"染め上がる","composition":"染め 上がる","dependencies":"染め 上がる","kanji":"染 上"}]}
+{"ent_seq":2873556}
 {"ent_seq":2873557,"k_ele":[{"keb":"絞り出し","composition":"搾り出し","dependencies":"搾り出し","kanji":"絞 出"},{"keb":"搾り出し","dependents":"絞り出し","kanji":"搾 出"}]}
 {"ent_seq":2873558,"k_ele":[{"keb":"曲げて","composition":"曲げ て","dependencies":"曲げ で て","kanji":"曲"},{"keb":"枉げて","kanji":"枉"}]}
 {"ent_seq":2873559,"k_ele":[{"keb":"早着","kanji":"早 着"}]}
 {"ent_seq":2873560,"k_ele":[{"keb":"寂する","kanji":"寂"}]}
 {"ent_seq":2873561,"k_ele":[{"keb":"制汗","dependents":"制汗スプレー 制汗剤 制汗性","kanji":"制 汗"}]}
 {"ent_seq":2873562,"k_ele":[{"keb":"待ち遠","dependents":"お待ちどおさま お待ちどお様 お待ち遠さま お待ち遠様 待ちどお 御待ち遠様","kanji":"待 遠"}]}
-{"ent_seq":2873563,"k_ele":[{"keb":"敵する","kanji":"敵"}]}
+{"ent_seq":2873563,"k_ele":[{"keb":"敵する","dependents":"敵せ 衆寡敵せず","kanji":"敵"}]}
 {"ent_seq":2873564,"k_ele":[{"keb":"幸いする","composition":"幸い する","dependencies":"幸い 成る 為る する","kanji":"幸"}]}
 {"ent_seq":2873565,"k_ele":[{"keb":"悪形","kanji":"悪 形"}]}
 {"ent_seq":2873566,"k_ele":[{"keb":"眼閃","composition":"眼 閃","dependencies":"目 眼 閃","kanji":"眼 閃"}]}
+{"ent_seq":2873567,"k_ele":[{"keb":"眼内閃光","composition":"眼内 閃光","dependencies":"眼内 閃光","kanji":"眼 内 閃 光"}]}
 {"ent_seq":2873569,"k_ele":[{"keb":"大手門","kanji":"大 手 門"}]}
+{"ent_seq":2873572}
+{"ent_seq":2873574,"k_ele":[{"keb":"温柔","dependents":"温柔しい","kanji":"温 柔"}]}
+{"ent_seq":2873577,"k_ele":[{"keb":"妖星","kanji":"妖 星"}]}
 {"ent_seq":2873582,"k_ele":[{"keb":"途轍","dependents":"途轍もない 途轍も無い","kanji":"途 轍"}]}
 {"ent_seq":2873583,"k_ele":[{"keb":"仕業","kanji":"仕 業"}]}
+{"ent_seq":2873584,"k_ele":[{"keb":"頭石","composition":"頭 石","dependencies":"頭 石","kanji":"頭 石"}]}
+{"ent_seq":2873585,"k_ele":[{"keb":"酢締め","kanji":"酢 締"}]}
+{"ent_seq":2873588,"k_ele":[{"keb":"揺られる","kanji":"揺"}]}
+{"ent_seq":2873590,"k_ele":[{"keb":"寮内","kanji":"寮 内"}]}
 {"ent_seq":2873591,"k_ele":[{"keb":"再来","dependents":"再来年 再来月 再来週","kanji":"再 来"}]}
+{"ent_seq":2873594}
 {"ent_seq":2873595,"k_ele":[{"keb":"縊れる","kanji":"縊"}]}
 {"ent_seq":2873596}
+{"ent_seq":2873598,"k_ele":[{"keb":"脱ぎ去る","composition":"脱ぎ 去る","dependencies":"脱ぎ 去る","kanji":"脱 去"}]}
 {"ent_seq":2873599}
+{"ent_seq":2873600,"k_ele":[{"keb":"呼び捨てる","composition":"呼び 捨てる","dependencies":"呼ぶ 呼び 捨てる","kanji":"呼 捨"}]}
+{"ent_seq":2873601,"k_ele":[{"keb":"揉み上げる","composition":"揉み 上げる","dependencies":"揉み 上げる","kanji":"揉 上"},{"keb":"揉みあげる","composition":"揉み あげる","dependencies":"揉み 上げる あげる","kanji":"揉"}]}
+{"ent_seq":2873602,"k_ele":[{"keb":"歩み出る","composition":"歩み 出る","dependencies":"歩み 出る","kanji":"歩 出"}]}
+{"ent_seq":2873603,"k_ele":[{"keb":"縦筋","kanji":"縦 筋"}]}
+{"ent_seq":2873604,"k_ele":[{"keb":"不貞る","dependents":"ふて ふて腐れ ふて腐れる","kanji":"不 貞"}]}
+{"ent_seq":2873606,"k_ele":[{"keb":"開き直り","kanji":"開 直"},{"keb":"開きなおり","composition":"開き なおり","dependencies":"開き なおる なおり","kanji":"開"}]}
+{"ent_seq":2873607,"k_ele":[{"keb":"盗み聞く","composition":"盗み 聞く","dependencies":"盗み 聞く","kanji":"盗 聞"}]}
+{"ent_seq":2873608,"k_ele":[{"keb":"着姿","kanji":"着 姿"}]}
+{"ent_seq":2873609,"k_ele":[{"keb":"作りたて","composition":"作り立て","dependencies":"作り立て","kanji":"作"},{"keb":"作り立て","dependents":"作りたて","kanji":"作 立"}]}
+{"ent_seq":2873610,"k_ele":[{"keb":"揚げたて","composition":"揚げ立て","dependencies":"揚げ立て","kanji":"揚"},{"keb":"揚げ立て","dependents":"揚げたて","kanji":"揚 立"}]}
+{"ent_seq":2873612}
+{"ent_seq":2873613,"k_ele":[{"keb":"茶飯","dependents":"家常茶飯 尋常茶飯 日常茶飯 日常茶飯事 茶飯事","kanji":"茶 飯"}]}
+{"ent_seq":2873614,"k_ele":[{"keb":"下品","kanji":"下 品"}]}
+{"ent_seq":2873615,"k_ele":[{"keb":"浣衣","kanji":"浣 衣"},{"keb":"澣衣","kanji":"澣 衣"}]}
+{"ent_seq":2873616,"k_ele":[{"keb":"ワイド馬券","composition":"ワイド 馬券","dependencies":"ワイド 馬券","kanji":"馬 券"}]}
+{"ent_seq":2873617}
+{"ent_seq":2873620,"k_ele":[{"keb":"火取る","kanji":"火 取"}]}
+{"ent_seq":2873622}
+{"ent_seq":2873624,"k_ele":[{"keb":"突き上がる","composition":"突き 上がる","dependencies":"突き 上がる","kanji":"突 上"}]}
+{"ent_seq":2873625}
+{"ent_seq":2873628,"k_ele":[{"keb":"笑いさざめく","composition":"笑い さざめく","dependencies":"笑い さざめく","kanji":"笑"}]}
+{"ent_seq":2873629,"k_ele":[{"keb":"御供","dependents":"人身御供 御供水","kanji":"御 供"}]}
+{"ent_seq":2873630}
+{"ent_seq":2873632,"k_ele":[{"keb":"にやけ顔","dependents":"ニヤケ顔","kanji":"顔"},{"keb":"ニヤケ顔","composition":"にやけ顔","dependencies":"にやけ顔","kanji":"顔"}]}
+{"ent_seq":2873633}
+{"ent_seq":2873634,"k_ele":[{"keb":"つじつま合わせ","composition":"辻褄合わせ","dependencies":"辻褄合わせ","kanji":"合"},{"keb":"辻褄合わせ","dependents":"つじつま合わせ","kanji":"辻 褄 合"}]}
+{"ent_seq":2873635}
+{"ent_seq":2873637,"k_ele":[{"keb":"髪色","kanji":"髪 色"}]}
+{"ent_seq":2873646,"k_ele":[{"keb":"舞い上げる","composition":"舞い 上げる","dependencies":"舞 舞い 上げる","kanji":"舞 上"},{"keb":"舞いあげる","composition":"舞い あげる","dependencies":"舞 舞い 上げる あげる","kanji":"舞"}]}
+{"ent_seq":2873648}
+{"ent_seq":2873650,"k_ele":[{"keb":"流れ去る","composition":"流れ 去る","dependencies":"流れ 去る","kanji":"流 去"},{"keb":"流れさる","composition":"流れ さる","dependencies":"流れ 然り 然る さる","kanji":"流"}]}
+{"ent_seq":2873651,"k_ele":[{"keb":"泳ぎ着く","composition":"泳ぎ 着く","dependencies":"泳ぐ 泳ぎ 着く","kanji":"泳 着"},{"keb":"泳ぎつく","composition":"泳ぎ つく","dependencies":"泳ぐ 泳ぎ 付く つく","kanji":"泳"},{"keb":"泳ぎ付く","composition":"泳ぎ 付く","dependencies":"泳ぐ 泳ぎ 付く","kanji":"泳 付"}]}
+{"ent_seq":2873653}
+{"ent_seq":2873655,"k_ele":[{"keb":"逃げ隠れ","dependents":"逃げかくれ","kanji":"逃 隠"},{"keb":"逃げかくれ","composition":"逃げ隠れ","dependencies":"逃げ隠れ","kanji":"逃"}]}
+{"ent_seq":2873656,"k_ele":[{"keb":"四方山","kanji":"四 方 山"}]}
+{"ent_seq":2873658,"k_ele":[{"keb":"埃まみれ","composition":"埃塗れ","dependencies":"埃塗れ","kanji":"埃"},{"keb":"埃塗れ","dependents":"埃まみれ","kanji":"埃 塗"}]}
+{"ent_seq":2873659}
+{"ent_seq":2873660,"k_ele":[{"keb":"駆け出る","composition":"駆け 出る","dependencies":"駆ける 駆け 出る","kanji":"駆 出"},{"keb":"かけ出る","composition":"かけ 出る","dependencies":"かけ 出る","kanji":"出"}]}
+{"ent_seq":2873661,"k_ele":[{"keb":"初弾","kanji":"初 弾"}]}
+{"ent_seq":2873662,"k_ele":[{"keb":"髪先","kanji":"髪 先"}]}
+{"ent_seq":2873663}
+{"ent_seq":2873664}
+{"ent_seq":2873665,"k_ele":[{"keb":"尻尾切り","dependents":"しっぽ切り とかげの尻尾切り トカゲのしっぽ切り トカゲの尻尾切り 蜥蜴の尻尾切り","kanji":"尻 尾 切"},{"keb":"しっぽ切り","composition":"尻尾切り","dependencies":"尻尾切り","dependents":"トカゲのしっぽ切り","kanji":"切"}]}
+{"ent_seq":2873667,"k_ele":[{"keb":"攻めかかる","composition":"攻め かかる","dependencies":"攻める 攻め 掛かる かかる","kanji":"攻"},{"keb":"攻め掛かる","composition":"攻め 掛かる","dependencies":"攻める 攻め 掛かる","kanji":"攻 掛"}]}
+{"ent_seq":2873669,"k_ele":[{"keb":"場景","kanji":"場 景"}]}
+{"ent_seq":2873671,"k_ele":[{"keb":"地頭","dependents":"泣く子と地頭には勝てない 泣く子と地頭には勝てぬ","kanji":"地 頭"}]}
+{"ent_seq":2873672}
+{"ent_seq":2873674,"k_ele":[{"keb":"噛み癖","dependents":"かみ癖","kanji":"噛 癖"},{"keb":"噛みぐせ","composition":"噛み ぐせ","dependencies":"噛み 癖 ぐせ","kanji":"噛"},{"keb":"かみ癖","composition":"噛み癖","dependencies":"噛み癖","kanji":"癖"}]}
+{"ent_seq":2873675,"k_ele":[{"keb":"誘い合わせる","composition":"誘い 合わせる","dependencies":"誘い 合わせる","kanji":"誘 合"}]}
+{"ent_seq":2873677,"k_ele":[{"keb":"角い","kanji":"角"}]}
+{"ent_seq":2873678,"k_ele":[{"keb":"決め技","kanji":"決 技"}]}
+{"ent_seq":2873680,"k_ele":[{"keb":"煮崩れる","composition":"煮 崩れる","dependencies":"煮る 煮 崩れる","kanji":"煮 崩"}]}
+{"ent_seq":2873681,"k_ele":[{"keb":"回しかける","composition":"回し かける","dependencies":"回し かける","kanji":"回"},{"keb":"回し掛ける","composition":"回し 掛ける","dependencies":"回し 掛ける","kanji":"回 掛"}]}
+{"ent_seq":2873682,"k_ele":[{"keb":"押し曲げる","composition":"押し 曲げる","dependencies":"押し 曲げる","kanji":"押 曲"}]}
+{"ent_seq":2873684}
+{"ent_seq":2873685}
+{"ent_seq":2873687,"k_ele":[{"keb":"湯温","kanji":"湯 温"}]}
+{"ent_seq":2873690,"k_ele":[{"keb":"一投","composition":"一 投","dependencies":"一 投げ 投","kanji":"一 投"}]}
+{"ent_seq":2873691,"k_ele":[{"keb":"愛戯","kanji":"愛 戯"}]}
+{"ent_seq":2873692}
+{"ent_seq":2873693}
+{"ent_seq":2873696,"k_ele":[{"keb":"淡々しい","kanji":"淡"},{"keb":"淡淡しい","composition":"淡淡 し い","dependencies":"淡々 淡淡 き し い","kanji":"淡 淡"}]}
+{"ent_seq":2873698,"k_ele":[{"keb":"激アツ","composition":"激熱","dependencies":"激熱","kanji":"激"},{"keb":"激熱","dependents":"激アツ","kanji":"激 熱"}]}
+{"ent_seq":2873699,"k_ele":[{"keb":"蒸したて","composition":"蒸し立て","dependencies":"蒸し立て","kanji":"蒸"},{"keb":"蒸し立て","dependents":"蒸したて","kanji":"蒸 立"}]}
+{"ent_seq":2873700,"k_ele":[{"keb":"驚きあきれる","composition":"驚き あきれる","dependencies":"驚き 呆れる あきれる","kanji":"驚"},{"keb":"驚き呆れる","composition":"驚き 呆れる","dependencies":"驚き 呆れる","kanji":"驚 呆"}]}
+{"ent_seq":2873701,"k_ele":[{"keb":"部屋数","composition":"部屋 数","dependencies":"部屋 数","kanji":"部 屋 数"}]}
+{"ent_seq":2873702,"k_ele":[{"keb":"犬好き","composition":"犬 好き","dependencies":"犬 好き","kanji":"犬 好"}]}
+{"ent_seq":2873703,"k_ele":[{"keb":"踏み下ろす","composition":"踏み 下ろす","dependencies":"踏む 踏み 下ろす","kanji":"踏 下"}]}
+{"ent_seq":2873704,"k_ele":[{"keb":"塗り替え","dependents":"塗替え","kanji":"塗 替"},{"keb":"塗り変え","composition":"塗り 変え","dependencies":"塗り 変え","kanji":"塗 変"},{"keb":"塗替え","composition":"塗り替え","dependencies":"塗り替え","kanji":"塗 替"},{"keb":"塗りかえ","composition":"塗り かえ","dependencies":"塗り かえ","kanji":"塗"}]}
+{"ent_seq":2873705,"k_ele":[{"keb":"拉する","kanji":"拉"}]}
+{"ent_seq":2873706,"k_ele":[{"keb":"染め変える","composition":"染め 変える","dependencies":"染め 変える","kanji":"染 変"},{"keb":"染め替える","composition":"染め 替える","dependencies":"染め 替える","kanji":"染 替"},{"keb":"染めかえる","composition":"染め かえる","dependencies":"染め かえる","kanji":"染"}]}
+{"ent_seq":2873707,"k_ele":[{"keb":"山向こう","kanji":"山 向"}]}
+{"ent_seq":2873708}
+{"ent_seq":2873709,"k_ele":[{"keb":"泥汚れ","composition":"泥 汚れ","dependencies":"泥 汚れ","kanji":"泥 汚"}]}
+{"ent_seq":2873711,"k_ele":[{"keb":"駆け入る","composition":"駆け 入る","dependencies":"駆ける 駆け 入る","kanji":"駆 入"},{"keb":"駈け入る","composition":"駈け 入る","dependencies":"駆ける 駈ける 駈け 入る","kanji":"駈 入"},{"keb":"かけ入る","composition":"かけ 入る","dependencies":"かけ 入る","kanji":"入"}]}
+{"ent_seq":2873712,"k_ele":[{"keb":"桂皮油","composition":"桂皮 油","dependencies":"桂皮 油","kanji":"桂 皮 油"}]}
+{"ent_seq":2873713,"k_ele":[{"keb":"堅果油","composition":"堅果 油","dependencies":"堅果 油","kanji":"堅 果 油"}]}
+{"ent_seq":2873716,"k_ele":[{"keb":"中質原油","composition":"中質 原油","dependencies":"中質 原油","kanji":"中 質 原 油"}]}
+{"ent_seq":2873717,"k_ele":[{"keb":"蓄蔵","kanji":"蓄 蔵"}]}
+{"ent_seq":2873718,"k_ele":[{"keb":"渡橋恐怖症","composition":"渡橋 恐怖症","dependencies":"渡橋 恐怖 症 恐怖症","kanji":"渡 橋 恐 怖 症"}]}
+{"ent_seq":2873719,"k_ele":[{"keb":"閃光現象","composition":"閃光 現象","dependencies":"閃光 現象","kanji":"閃 光 現 象"}]}
+{"ent_seq":2873720,"k_ele":[{"keb":"扼腕","dependents":"切歯扼腕","kanji":"扼 腕"},{"keb":"搤腕","kanji":"搤 腕"}]}
+{"ent_seq":2873721,"k_ele":[{"keb":"衆寡敵せず","composition":"衆寡 敵せ ず","dependencies":"衆寡 敵す 敵する 敵せ ず","kanji":"衆 寡 敵"}]}
+{"ent_seq":2873723,"k_ele":[{"keb":"処","dependents":"いたる処 お処 それ処か むかしむかしある処に 事務処 人間到る処青山あり 人間到る処青山有り 人間至る処青山あり 今の処 今ん処 他処 代表処 休み処 使い処 候処 六処 其れ処 其れ処か 処か 処じゃない 処ではない 処格 処生訓 切処 到る処 同処 和食処 四念処 国処 当処 御処 捉え処 捕え処 捕らえ処 捨て処 昔々ある処に 有名処 来処 棲み処 止め処 止め処なく 止め処無い 止め処無く 止処 泣き処 湾処 甘味処 生処 留処 留処無い 秘処 空無辺処 米処 肉処 至る処 茶処 見た処 詰まる処 酒処 閑処 隠し処 隠れ処 食べ処 食処 魔処 麺処","kanji":"処"}]}
+{"ent_seq":2873725,"k_ele":[{"keb":"伊達や酔狂で","composition":"伊達 や 酔狂 で","dependencies":"伊達 や 酔狂 で","kanji":"伊 達 酔 狂"},{"keb":"だてや酔狂で","composition":"だて や 酔狂 で","dependencies":"伊達 だて や 酔狂 で","kanji":"酔 狂"},{"keb":"だてや酔興で","composition":"だて や 酔興 で","dependencies":"伊達 だて や 酔狂 酔興 で","kanji":"酔 興"},{"keb":"伊達や酔興で","composition":"伊達 や 酔興 で","dependencies":"伊達 や 酔狂 酔興 で","kanji":"伊 達 酔 興"}]}
+{"ent_seq":2873726,"k_ele":[{"keb":"にべ無い","composition":"にべ 無い","dependencies":"にべ 無い","kanji":"無"}]}
+{"ent_seq":2873727,"k_ele":[{"keb":"膝蓋靭帯","composition":"膝蓋 靭帯","dependencies":"膝蓋 靱帯 靭帯","kanji":"膝 蓋 靭 帯"}]}
+{"ent_seq":2873728,"k_ele":[{"keb":"下鼻甲介","composition":"下鼻 甲 介","dependencies":"下鼻 甲 介","kanji":"下 鼻 甲 介"}]}
+{"ent_seq":2873729,"k_ele":[{"keb":"多肢症","composition":"多肢 症","dependencies":"多肢 症","kanji":"多 肢 症"}]}
+{"ent_seq":2873730,"k_ele":[{"keb":"三番叟","composition":"三 番 叟","dependencies":"三 番 叟","kanji":"三 番 叟"}]}
+{"ent_seq":2873731,"k_ele":[{"keb":"三番","composition":"三 番","dependencies":"三 番","kanji":"三 番"}]}
+{"ent_seq":2873732,"k_ele":[{"keb":"泣き疲れる","composition":"泣き 疲れる","dependencies":"泣き 疲れる","kanji":"泣 疲"},{"keb":"泣きつかれる","composition":"泣きつか れる","dependencies":"泣き つう つ か つか 泣きつか れる","kanji":"泣"}]}
+{"ent_seq":2873733,"k_ele":[{"keb":"蛇不登","composition":"蛇 不登","dependencies":"蛇 不登","kanji":"蛇 不 登"}]}
 {"ent_seq":9999999,"k_ele":[{"keb":"ＪＭｄｉｃｔ"}]}
 {"ent_seq":5000011,"k_ele":[{"keb":"２ちゃんねる","composition":"２ ちゃんねる","dependencies":"2 ２ チャンネル ちゃんねる"}]}
 {"ent_seq":5000012,"k_ele":[{"keb":"３Ｍ","composition":"3M","dependencies":"3M"}]}
